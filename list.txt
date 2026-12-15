@@ -10,3 +10,4 @@ apfel
 birnen
 bananen
 schokolade 2x
+kartoffel
