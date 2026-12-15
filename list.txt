@@ -9,4 +9,4 @@ weizenbier
 apfel
 birnen
 bananen
-schokolade
+schokolade 2x
